@@ -232,3 +232,4 @@ cd backend && python simple_server.py
 
 📚 **Full Documentation**: See `DEPLOYMENT.md`, `PRODUCTION_CHECKLIST.md`, and `ENVIRONMENT_VARIABLES.md`
 "# Physical-AI-Humanoid-Robotics-Essentials" 
+"# Physical-AI-Humanoid-Robotics-Essentials" 
